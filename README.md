@@ -1,6 +1,19 @@
 # InTechT
 
-Static technology-services website.
+Multi-page digital-agency website presenting **InTechT** services, team information, portfolio work, and contact content. It is a static HTML/CSS/JavaScript frontend suitable for GitHub Pages.
+
+## Features
+
+- Dedicated pages for website design, web applications, mobile development, UI/UX design, scraping, and content writing.
+- Portfolio listing and portfolio-detail pages.
+- About, team, FAQ, contact, and custom 404 pages.
+
+## Project structure
+
+- `index.html` — agency homepage.
+- Service-specific `.html` files — individual service pages.
+- `portfolio.html` and `portfolio-detail.html` — work showcase.
+- `assets/` — styles, scripts, images, and vendor libraries.
 
 ## Technology
 
