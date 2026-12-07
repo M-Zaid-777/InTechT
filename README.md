@@ -1,36 +1,29 @@
-# InTechT
+# InTechT Agency Website
 
-Multi-page digital-agency website presenting **InTechT** services, team information, portfolio work, and contact content. It is a static HTML/CSS/JavaScript frontend suitable for GitHub Pages.
+A multi-page website for the InTechT digital agency. It introduces the team, services, and portfolio through a static HTML, CSS, and JavaScript frontend.
 
-## Features
+## Pages and features
 
-- Dedicated pages for website design, web applications, mobile development, UI/UX design, scraping, and content writing.
-- Portfolio listing and portfolio-detail pages.
+- Separate pages for web design, web applications, mobile development, UI/UX design, web scraping, and content writing.
+- Portfolio pages for browsing work and viewing a project detail page.
 - About, team, FAQ, contact, and custom 404 pages.
 
-## Project structure
+## Project files
 
-- `index.html` — agency homepage.
-- Service-specific `.html` files — individual service pages.
-- `portfolio.html` and `portfolio-detail.html` — work showcase.
-- `assets/` — styles, scripts, images, and vendor libraries.
+- `index.html` is the homepage. Other HTML files provide the service and information pages.
+- `assets/css/` contains the site styles.
+- `assets/js/` contains the site scripts.
+- `assets/images/` contains the page imagery.
+- `assets/vendors/` contains third-party frontend libraries.
 
-## Technology
+## Run it locally
 
-HTML, CSS, and JavaScript.
+From the repository folder, start a static web server with `python -m http.server 8000`, then open `http://localhost:8000`. Keep the `assets/` folder beside the HTML files.
 
-## Local setup
+## Hosting
 
-Serve the repository root with a static web server, for example `python -m http.server 8000`, then open `http://localhost:8000`. Keep all HTML pages and asset directories together.
-
-## Deployment
-
-Use GitHub Pages with the `main` branch and repository root. GitHub Pages serves the frontend only; forms need a separately configured submission service.
-
-## Repository contents
-
-Source files and supplied assets are retained. Generated build output and Python caches are excluded. Keep private credentials in local environment configuration.
+This is a static site and can be served by GitHub Pages from the `main` branch and repository root. Contact forms need a separate submission service because GitHub Pages does not run server-side code.
 
 ## License
 
-No project license was supplied. Review ownership and third-party asset licenses before redistribution.
+No license file was included with the project. Review ownership and third-party asset permissions before redistributing it.
