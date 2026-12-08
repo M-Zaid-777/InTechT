@@ -2,6 +2,8 @@
 
 A multi-page website for the InTechT digital agency. It introduces the team, services, and portfolio through a static HTML, CSS, and JavaScript frontend.
 
+**Live site:** [Open the InTechT Agency Website](https://m-zaid-777.github.io/InTechT/)
+
 ## Pages and features
 
 - Separate pages for web design, web applications, mobile development, UI/UX design, web scraping, and content writing.
