@@ -26,6 +26,11 @@ From the repository folder, start a static web server with `python -m http.serve
 
 This is a static site and can be served by GitHub Pages from the `main` branch and repository root. Contact forms need a separate submission service because GitHub Pages does not run server-side code.
 
+## Known limitations
+
+- The contact and FAQ forms point to `assets/inc/sendemail.php`, which is not included in this repository. They cannot send submissions until a handler or external form service is configured.
+- Newsletter forms are placeholders and do not have a submission service configured.
+
 ## License
 
 No license file was included with the project. Review ownership and third-party asset permissions before redistributing it.
