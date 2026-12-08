@@ -30,6 +30,9 @@ This is a static site and can be served by GitHub Pages from the `main` branch a
 
 - The contact and FAQ forms point to `assets/inc/sendemail.php`, which is not included in this repository. They cannot send submissions until a handler or external form service is configured.
 - Newsletter forms are placeholders and do not have a submission service configured.
+- Portfolio cards all open the same `portfolio-detail.html` page. Individual project pages have yet to be added.
+- Several pages reference `assets/images/favicons/site.webmanifest`, which is missing from the repository. Add the manifest or remove the unused references before relying on browser installation features.
+- Pages include a Google Maps script over HTTP, which browsers can block on the HTTPS deployment. The contact page also includes a separate HTTPS map embed. The script reference needs an HTTPS update or removal if the embed is sufficient.
 
 ## License
 
